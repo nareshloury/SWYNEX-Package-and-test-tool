@@ -1,0 +1,5 @@
+Source records: 160
+Accepted output records: 160
+Rejected output records: 0
+Automated tests: 7 passed
+Package wheel: dist/swynex_invoice_tool-1.0.0-py3-none-any.whl

@@ -1,0 +1,2 @@
+line_number,invoice_id,reason
+2,MISS-001,Missing required field(s): customer_code

@@ -1,0 +1,10 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/SWYNEX_Task4_Package_and_Test_Tool
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: swynex-invoice-tool
+  Building wheel for swynex-invoice-tool (pyproject.toml): started
+  Building wheel for swynex-invoice-tool (pyproject.toml): finished with status 'done'
+  Created wheel for swynex-invoice-tool: filename=swynex_invoice_tool-1.0.0-py3-none-any.whl size=6112 sha256=7a36ffe38eb6ad5c9d7d8e130db04e6e8c036b2ba7901803a63274eec6911c3d
+  Stored in directory: /tmp/pip-ephem-wheel-cache-idyl024g/wheels/18/4c/7c/66875eb89ee3eaa33e0c2ef396e538a0670c9edceb42894502
+Successfully built swynex-invoice-tool

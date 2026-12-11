@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,160 accepted; 0 rejected; exit code 0,160 accepted; 0 rejected; exit code 0,PASS,evidence/normal-run.txt; output/run-summary.json
+T02,Missing or empty input,Header-only CSV handled without crash; 0 records; exit code 0,0 accepted; 0 rejected; exit code 0,PASS,evidence/empty-run.txt; output/empty-summary.json
+T03,Constraint violation,Invalid quantity rejected with reason; valid row accepted,1 accepted; 1 rejected (quantity must be a positive whole number),PASS,evidence/constraint-run.txt; output/constraint-rejected.csv
+T04,Duplicate invoice ID,First valid occurrence accepted; later duplicate rejected,2 accepted; 1 rejected; duplicates=1,PASS,evidence/duplicate-run.txt; output/duplicate-rejected.csv
+T05,Missing input path,Clear input error; CLI exit code 2,CLI returned exit code 2 with clear input-file error; confirmed by automated test.,PASS,evidence/unittest-results.txt

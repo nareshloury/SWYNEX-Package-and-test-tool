@@ -1,0 +1,10 @@
+{
+  "input_file": "practice-data.csv",
+  "total_rows": 160,
+  "accepted": 160,
+  "rejected": 0,
+  "duplicates": 0,
+  "rejection_reasons": {},
+  "accepted_output": "output/accepted-invoices.csv",
+  "rejected_output": "output/rejected-invoices.csv"
+}

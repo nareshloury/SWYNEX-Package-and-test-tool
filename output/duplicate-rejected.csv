@@ -1,0 +1,2 @@
+line_number,invoice_id,reason
+3,DUP-001,duplicate invoice_id; first valid occurrence retained

@@ -1,0 +1,12 @@
+{
+  "input_file": "duplicate-invoices.csv",
+  "total_rows": 3,
+  "accepted": 2,
+  "rejected": 1,
+  "duplicates": 1,
+  "rejection_reasons": {
+    "duplicate invoice_id": 1
+  },
+  "accepted_output": "output/duplicate-accepted.csv",
+  "rejected_output": "output/duplicate-rejected.csv"
+}

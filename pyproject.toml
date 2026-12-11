@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swynex-invoice-tool"
+version = "1.0.0"
+description = "Packaged CSV invoice validation CLI for SWYNEX Task 04"
+requires-python = ">=3.10"
+readme = "README.md"
+license = {text = "Educational practice project"}
+authors = [{name = "SWYNEX Internship Learner"}]
+dependencies = []
+
+[project.scripts]
+invoice-tool = "invoice_tool.cli:main"
+
+[tool.setuptools]
+packages = ["invoice_tool"]

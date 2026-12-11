@@ -1,0 +1,12 @@
+{
+  "input_file": "constraint-violation.csv",
+  "total_rows": 2,
+  "accepted": 1,
+  "rejected": 1,
+  "duplicates": 0,
+  "rejection_reasons": {
+    "quantity must be a positive whole number": 1
+  },
+  "accepted_output": "output/constraint-accepted.csv",
+  "rejected_output": "output/constraint-rejected.csv"
+}

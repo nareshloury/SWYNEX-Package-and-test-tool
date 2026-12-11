@@ -1,0 +1,2 @@
+invoice_id,date,customer_code,quantity,unit_price,tax_rate
+MISS-001,2026-02-01,,2,100,10

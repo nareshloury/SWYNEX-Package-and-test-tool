@@ -1,0 +1,25 @@
+test_cli_help (test_invoice_tool.InvoiceToolTests.test_cli_help) ... ok
+test_cli_missing_input_returns_exit_code_2 (test_invoice_tool.InvoiceToolTests.test_cli_missing_input_returns_exit_code_2) ... ok
+test_duplicate_id_keeps_first_valid_record (test_invoice_tool.InvoiceToolTests.test_duplicate_id_keeps_first_valid_record) ... ok
+test_header_only_empty_input (test_invoice_tool.InvoiceToolTests.test_header_only_empty_input) ... ok
+test_invalid_quantity_rejected (test_invoice_tool.InvoiceToolTests.test_invalid_quantity_rejected) ... ok
+test_missing_input_file (test_invoice_tool.InvoiceToolTests.test_missing_input_file) ... ok
+test_normal_single_invoice (test_invoice_tool.InvoiceToolTests.test_normal_single_invoice) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.011s
+
+OK
+usage: python -m unittest [-h] --input INPUT [--output OUTPUT]
+                          [--rejected REJECTED] [--summary SUMMARY]
+                          [--log LOG]
+
+Validate and package invoice CSV records.
+
+options:
+  -h, --help           show this help message and exit
+  --input INPUT        Source CSV path
+  --output OUTPUT      Accepted CSV output
+  --rejected REJECTED  Rejected CSV output
+  --summary SUMMARY    JSON summary output
+  --log LOG            Processing log output

@@ -1,0 +1,46 @@
+{
+  "source_invoice_count": 160,
+  "customer_count": 5,
+  "data": [
+    {
+      "customer_code": "Customer Code 1",
+      "invoice_count": 32,
+      "quantity_total": 178,
+      "subtotal": "47906.00",
+      "tax_amount": "5450.14",
+      "grand_total": "53356.14"
+    },
+    {
+      "customer_code": "Customer Code 2",
+      "invoice_count": 32,
+      "quantity_total": 215,
+      "subtotal": "59406.00",
+      "tax_amount": "6056.93",
+      "grand_total": "65462.93"
+    },
+    {
+      "customer_code": "Customer Code 3",
+      "invoice_count": 32,
+      "quantity_total": 216,
+      "subtotal": "56764.00",
+      "tax_amount": "4918.99",
+      "grand_total": "61682.99"
+    },
+    {
+      "customer_code": "Customer Code 4",
+      "invoice_count": 32,
+      "quantity_total": 156,
+      "subtotal": "43976.00",
+      "tax_amount": "3942.89",
+      "grand_total": "47918.89"
+    },
+    {
+      "customer_code": "Customer Code 5",
+      "invoice_count": 32,
+      "quantity_total": 197,
+      "subtotal": "50767.00",
+      "tax_amount": "5224.61",
+      "grand_total": "55991.61"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+invoice_id,date,customer_code,quantity,unit_price,tax_rate,subtotal,tax_amount,invoice_total
+GOOD-002,2026-02-02,Customer Code 2,2,25,5,50.00,2.50,52.50
